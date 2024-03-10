@@ -5,19 +5,19 @@ import (
 	"log"
 
 	"git.foosoft.net/alex/goldsmith"
-	"git.foosoft.net/alex/goldsmith-components/devserver"
-	"git.foosoft.net/alex/goldsmith-components/plugins/absolute"
-	"git.foosoft.net/alex/goldsmith-components/plugins/breadcrumbs"
-	"git.foosoft.net/alex/goldsmith-components/plugins/collection"
-	"git.foosoft.net/alex/goldsmith-components/plugins/document"
-	"git.foosoft.net/alex/goldsmith-components/plugins/frontmatter"
-	"git.foosoft.net/alex/goldsmith-components/plugins/index"
-	"git.foosoft.net/alex/goldsmith-components/plugins/layout"
-	"git.foosoft.net/alex/goldsmith-components/plugins/markdown"
-	"git.foosoft.net/alex/goldsmith-components/plugins/summary"
-	"git.foosoft.net/alex/goldsmith-components/plugins/syntax"
-	"git.foosoft.net/alex/goldsmith-components/plugins/tags"
-	"git.foosoft.net/alex/goldsmith-components/plugins/thumbnail"
+	"git.foosoft.net/alex/goldsmith/devserver"
+	"git.foosoft.net/alex/goldsmith/plugins/absolute"
+	"git.foosoft.net/alex/goldsmith/plugins/breadcrumbs"
+	"git.foosoft.net/alex/goldsmith/plugins/collection"
+	"git.foosoft.net/alex/goldsmith/plugins/document"
+	"git.foosoft.net/alex/goldsmith/plugins/frontmatter"
+	"git.foosoft.net/alex/goldsmith/plugins/index"
+	"git.foosoft.net/alex/goldsmith/plugins/layout"
+	"git.foosoft.net/alex/goldsmith/plugins/markdown"
+	"git.foosoft.net/alex/goldsmith/plugins/summary"
+	"git.foosoft.net/alex/goldsmith/plugins/syntax"
+	"git.foosoft.net/alex/goldsmith/plugins/tags"
+	"git.foosoft.net/alex/goldsmith/plugins/thumbnail"
 	"github.com/PuerkitoBio/goquery"
 )
 
@@ -48,7 +48,8 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		"Layout": "index",
 	}
 
-	errs := goldsmith.Begin(contentDir).
+	var gs goldsmith.Goldsmith
+	errs := gs.Begin(contentDir).
 		Cache(cacheDir).
 		Chain(frontmatter.New()).
 		Chain(markdown.New()).

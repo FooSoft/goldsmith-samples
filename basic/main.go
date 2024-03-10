@@ -5,12 +5,12 @@ import (
 	"log"
 
 	"git.foosoft.net/alex/goldsmith"
-	"git.foosoft.net/alex/goldsmith-components/devserver"
-	"git.foosoft.net/alex/goldsmith-components/filters/condition"
-	"git.foosoft.net/alex/goldsmith-components/plugins/frontmatter"
-	"git.foosoft.net/alex/goldsmith-components/plugins/layout"
-	"git.foosoft.net/alex/goldsmith-components/plugins/markdown"
-	"git.foosoft.net/alex/goldsmith-components/plugins/minify"
+	"git.foosoft.net/alex/goldsmith/devserver"
+	"git.foosoft.net/alex/goldsmith/filters/condition"
+	"git.foosoft.net/alex/goldsmith/plugins/frontmatter"
+	"git.foosoft.net/alex/goldsmith/plugins/layout"
+	"git.foosoft.net/alex/goldsmith/plugins/markdown"
+	"git.foosoft.net/alex/goldsmith/plugins/minify"
 )
 
 type builder struct {
@@ -18,15 +18,15 @@ type builder struct {
 }
 
 func (self *builder) Build(srcDir, dstDir, cacheDir string) {
-	errs := goldsmith.
-		Begin(srcDir).                        // read files from srcDir
-		Chain(frontmatter.New()).             // extract frontmatter and store it as metadata
-		Chain(markdown.New()).                // convert *.md files to *.html files
-		Chain(layout.New()).                  // apply *.gohtml templates to *.html files
-		FilterPush(condition.New(self.dist)). // push a dist-only conditional filter onto the stack
-		Chain(minify.New()).                  // minify *.html, *.css, *.js, etc. files
-		FilterPop().                          // pop off the last filter pushed onto the stack
-		End(dstDir)                           // write files to dstDir
+	var gs goldsmith.Goldsmith
+	errs := gs.Begin(srcDir).
+		Chain(frontmatter.New()).
+		Chain(markdown.New()).
+		Chain(layout.New()).
+		FilterPush(condition.New(self.dist)).
+		Chain(minify.New()).
+		FilterPop().
+		End(dstDir)
 
 	for _, err := range errs {
 		log.Print(err)
