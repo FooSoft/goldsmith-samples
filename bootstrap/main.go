@@ -48,9 +48,8 @@ func (self *builder) Build(contentDir, buildDir, cacheDir string) {
 		"Layout": "index",
 	}
 
-	var gs goldsmith.Goldsmith
+	gs := goldsmith.Goldsmith{CacheDir: cacheDir}
 	errs := gs.Begin(contentDir).
-		Cache(cacheDir).
 		Chain(frontmatter.New()).
 		Chain(markdown.New()).
 		Chain(summary.New()).
