@@ -1,9 +1,9 @@
-module git.foosoft.net/alex/goldsmith-samples
+module codeberg.org/foosoft/goldsmith-samples
 
 go 1.18
 
 require (
-	git.foosoft.net/alex/goldsmith v0.0.0-20240407053025-90326ba08171
+	codeberg.org/foosoft/goldsmith v0.0.0-20240407053025-90326ba08171
 	github.com/PuerkitoBio/goquery v1.8.1
 )
 

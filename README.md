@@ -1,3 +1,3 @@
 # Goldsmith-Samples
 
-This is a repository of [Goldsmith](https://git.foosoft.net/alex/goldsmith.git) samples.
+This is a repository of [Goldsmith](https://codeberg.org/foosoft/goldsmith.git) samples.
