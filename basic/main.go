@@ -4,13 +4,13 @@ import (
 	"flag"
 	"log"
 
-	"codeberg.org/foosoft/goldsmith"
-	"codeberg.org/foosoft/goldsmith/devserver"
-	"codeberg.org/foosoft/goldsmith/filters/condition"
-	"codeberg.org/foosoft/goldsmith/plugins/frontmatter"
-	"codeberg.org/foosoft/goldsmith/plugins/layout"
-	"codeberg.org/foosoft/goldsmith/plugins/markdown"
-	"codeberg.org/foosoft/goldsmith/plugins/minify"
+	"git.sr.ht/~foosoft/goldsmith"
+	"git.sr.ht/~foosoft/goldsmith/devserver"
+	"git.sr.ht/~foosoft/goldsmith/filters/condition"
+	"git.sr.ht/~foosoft/goldsmith/plugins/frontmatter"
+	"git.sr.ht/~foosoft/goldsmith/plugins/layout"
+	"git.sr.ht/~foosoft/goldsmith/plugins/markdown"
+	"git.sr.ht/~foosoft/goldsmith/plugins/minify"
 )
 
 type builder struct {

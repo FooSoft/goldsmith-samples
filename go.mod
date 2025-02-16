@@ -1,10 +1,10 @@
-module codeberg.org/foosoft/goldsmith-samples
+module git.src.ht/~foosoft/goldsmith-samples
 
 go 1.24.0
 
 require (
-	codeberg.org/foosoft/goldsmith v0.0.0-20250213041652-89c00421c5bb
-	github.com/PuerkitoBio/goquery v1.10.1
+	git.sr.ht/~foosoft/goldsmith v0.0.0-20250216171411-8ed70e205042
+	github.com/PuerkitoBio/goquery v1.10.2
 )
 
 require (
