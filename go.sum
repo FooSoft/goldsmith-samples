@@ -1,5 +1,5 @@
-git.sr.ht/~foosoft/goldsmith v0.0.0-20250216171411-8ed70e205042 h1:BKTEWbnQPP0Qo/JMkVvvD4S5ktEzBle5z7toosvwnJE=
-git.sr.ht/~foosoft/goldsmith v0.0.0-20250216171411-8ed70e205042/go.mod h1:bbTovq/jCRkleGWLQpsrgIVqugAmuHhhC4uRpqXH8F0=
+go.foosoft.net/goldsmith v0.0.0-20250216171411-8ed70e205042 h1:BKTEWbnQPP0Qo/JMkVvvD4S5ktEzBle5z7toosvwnJE=
+go.foosoft.net/goldsmith v0.0.0-20250216171411-8ed70e205042/go.mod h1:bbTovq/jCRkleGWLQpsrgIVqugAmuHhhC4uRpqXH8F0=
 github.com/BurntSushi/toml v1.4.0 h1:kuoIxZQy2WRRk1pttg9asf+WVv6tWQuBNVmK8+nqPr0=
 github.com/BurntSushi/toml v1.4.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
 github.com/PuerkitoBio/goquery v1.10.2 h1:7fh2BdHcG6VFZsK7toXBT/Bh1z5Wmy8Q9MV9HqT2AM8=

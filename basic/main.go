@@ -4,13 +4,13 @@ import (
 	"flag"
 	"log"
 
-	"git.sr.ht/~foosoft/goldsmith"
-	"git.sr.ht/~foosoft/goldsmith/devserver"
-	"git.sr.ht/~foosoft/goldsmith/filters/condition"
-	"git.sr.ht/~foosoft/goldsmith/plugins/frontmatter"
-	"git.sr.ht/~foosoft/goldsmith/plugins/layout"
-	"git.sr.ht/~foosoft/goldsmith/plugins/markdown"
-	"git.sr.ht/~foosoft/goldsmith/plugins/minify"
+	"go.foosoft.net/goldsmith"
+	"go.foosoft.net/goldsmith/devserver"
+	"go.foosoft.net/goldsmith/filters/condition"
+	"go.foosoft.net/goldsmith/plugins/frontmatter"
+	"go.foosoft.net/goldsmith/plugins/layout"
+	"go.foosoft.net/goldsmith/plugins/markdown"
+	"go.foosoft.net/goldsmith/plugins/minify"
 )
 
 type builder struct {

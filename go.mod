@@ -3,7 +3,7 @@ module git.src.ht/~foosoft/goldsmith-samples
 go 1.24.0
 
 require (
-	git.sr.ht/~foosoft/goldsmith v0.0.0-20250216171411-8ed70e205042
+	go.foosoft.net/goldsmith v0.0.0-20250216171411-8ed70e205042
 	github.com/PuerkitoBio/goquery v1.10.2
 )
 
